@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .relative3{
+            height: 250px;
+            width: 250px;
+           background: #3F5EFB;
+background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(210, 70, 252, 0.85) 96%);
+            position: relative;
+            left: 160px;
+            z-index: 2px;
+            
+        }
+        .relative4{
+            height: 250px;
+            width: 250px;
+            background: #22C1C3;
+background: linear-gradient(0deg,rgba(34, 193, 195, 1) 2%, rgba(253, 187, 45, 1) 100%);
+            position: relative;
+            bottom: 50px;
+            
+        }
+        /* .ved{
+            height: 600px;
+            width: 500px;
+            border: 1px solid orangered;
+            position: relative;
+            left: 160px;
+        }
+        .tech{
+            height: 150px;
+            width: 150px;
+            background-color: rgb(215, 134, 12);
+            position:absolute;
+            left: 160px;
+        } */
+        .fixed{
+            height: 250px;
+            width: 250px;
+background: #423ab4;
+background: linear-gradient(85deg,rgba(66, 58, 180, 0.66) 0%, rgba(82, 56, 167, 0.73) 4%, rgba(253, 29, 29, 1) 45%, rgba(229, 137, 69, 0.71) 71%, rgba(212, 216, 98, 1) 90%, rgba(68, 142, 252, 0.76) 98%, rgba(252, 176, 69, 1) 100%);
+            position: fixed;
+            left: 60px;
+            bottom: 80px;
+            left: 200px;
+            z-index: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="relative3">
+
+    </div>
+    <div class="relative4">
+        <p>hello world</p>
+
+    </div>
+    <div class="ved">
+        <div class="tech"></div>
+
+    </div>
+    <div class="fixed">
+
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .relative{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+            position: relative;
+            left: 140px;
+            z-index: 1;
+        }
+        .relative2{
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+            position: relative;
+            bottom: 30px;
+        }
+        /* .parent{
+            height: 500px;
+            width: 400px;
+            border: 1px solid black;
+            position: relative;
+            left: 140px;
+        }
+        .child{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            position: absolute;
+            left: 140px;
+        } */
+        .fixed{
+            height: 200px;
+            width: 200px;
+            background-color: magenta;
+            position: fixed;
+            left: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1st position relative -->
+    <div class="relative">
+
+    </div>
+    <div class="relative2">
+
+    </div>
+    <!-- 2nd position absolute -->
+     <div class="parent">
+        <div class="child"></div>
+     </div>
+     <div class="fixed">
+
+     </div>
+</body>
+</html>

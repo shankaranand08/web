@@ -1,0 +1,19 @@
+p{
+    font-size: 3rem;
+    text-shadow:-1px 12px 17px red;
+}
+img{
+    height: 80vh;
+    width:70vw ;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid red;
+    box-shadow: 6px -3px 7px 0px red;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}

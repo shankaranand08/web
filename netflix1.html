@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     *{
+    padding: 0;
+    margin: 0;
+}
+
+.background{
+    background-image: url(background.png);
+    height: 766px;
+}
+
+/* FIXED */
+.box{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.6); 
+    display: flex;
+    flex-direction: column; 
+}
+
+.logo img{
+    height: 30px;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.para{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1; 
+    text-align: center;
+    flex-direction: column;
+}
+.para p{
+    color: white;
+    font-size: 18px;
+    margin-top: 30px;
+}
+.para h1{
+  font-size: 70px;
+
+}
+.para h2{
+    font-size: 70px;
+}
+.para h3{
+    font-size: 20px;
+    margin-top: 10px;
+    
+}
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.text input{
+
+     margin-top: 20px;
+    padding: 18px;
+    background-color: rgb(51, 51, 50);
+    width: 350px;
+    border: none;
+    border-radius: 7px;
+}
+.start-btn{
+    margin-top: 20px;
+    padding: 18px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 20px;
+    border-radius: 7px;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="background">
+      
+
+        <div class="box">
+
+             <div class="logo">
+            <img src="logo.svg" alt="">
+            <div class="button">
+                <button>english</button>
+                <button>sign-in</button>
+              
+            </div>
+             
+        </div>
+
+  
+   <div class="para">
+    <h1>Unlimited movies,</h1>
+    <h2>shows, and more</h2>
+<h3>Starts at ₹149. Cancel at any time.</h3>
+<p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+<div class="text">
+    <input type="text" placeholder="email Adress">
+   <a href="https://vedittech.in/"> <button class="start-btn"> Get Started ></button></a>
+   </div>
+
+
+        </div>
+   
+
+    </div>
+   
+    
+    
+</body>
+</html>

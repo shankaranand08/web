@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .boxes{
+            height: auto;
+            width: 100vw;
+            background-color: red;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+
+        }
+        .box{
+            height: 120px;
+            width: 300px;
+            background-color: aqua;
+            margin: 7px;
+        }
+        @media screen and (max-width:630px){
+            .boxes{
+                grid-template-columns: 1fr;
+                
+            }
+            .box{
+                background-color: green;
+               
+            }
+        }
+    </style>
+</head>
+<body>
+   <div class="boxes">
+    <div class="box">
+        <h1>hello</h1>
+    </div>
+    <div class="box">
+        hii
+    </div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    
+    
+   </div> 
+</body>
+</html>
